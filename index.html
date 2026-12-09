@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Silau Tour & Truck menyediakan sewa bus wisata, perjalanan kantor, dan transportasi acara di Indonesia." data-i18n-content="metaDescription">
+  <title data-i18n="siteTitle">Silau Tour & Truck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- #region Loading screen -->
+  <div class="site-loader" role="status" aria-live="polite" aria-label="Memuat halaman Silau Tour & Truck" data-i18n-aria-label="loadingLabel">
+    <img class="site-loader-logo" src="assets/images/branding/silau-logo.png" alt="">
+    <div class="site-loader-progress" aria-hidden="true"><span></span></div>
+    <p data-i18n="loading">Loading...</p>
+  </div>
+  <!-- #endregion Loading screen -->
+
+  <!-- #region Header and navigation -->
+  <header class="header" id="beranda">
+    <nav class="navbar" aria-label="Navigasi utama" data-i18n-aria-label="mainNavigation">
+      <a class="brand" href="#beranda" aria-label="Silau Tour & Truck, kembali ke beranda" data-i18n-aria-label="brandHome">
+        <img class="brand-logo" src="assets/images/branding/silau-logo.png" alt="SILAU">
+        <span class="brand-name">
+          <strong>Silau Tour & Truck</strong>
+          <small data-i18n="brandTagline">Bus &amp; Travel</small>
+        </span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#beranda" data-i18n="navHome">Beranda</a>
+        <a href="#layanan" data-i18n="navServices">Layanan</a>
+        <a href="#armada" data-i18n="navFleet">Armada</a>
+        <a href="#tentang" data-i18n="navAbout">Tentang</a>
+        <a class="nav-cta" href="#pesan" data-i18n="navBooking">Pemesanan</a>
+      </div>
+      <div class="nav-controls">
+        <button class="language-toggle" type="button" aria-label="Pilih bahasa" aria-haspopup="dialog" aria-controls="language-dialog" data-i18n-aria-label="languageButtonLabel">
+          <span aria-hidden="true">Aa</span>
+          <span data-current-language>ID</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Buka menu" aria-controls="nav-links" aria-expanded="false" data-i18n-aria-label="menuOpen">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <!-- #endregion Header and navigation -->
+
+  <!-- #region Language selection dialog -->
+  <dialog class="language-dialog" id="language-dialog" aria-labelledby="language-dialog-title">
+    <button class="language-close" type="button" aria-label="Tutup pilihan bahasa" data-close-language data-i18n-aria-label="languageClose">&times;</button>
+    <span class="eyebrow" data-i18n="languageKicker">Pilihan bahasa</span>
+    <h2 id="language-dialog-title" data-i18n="languageTitle">Pilih bahasa situs</h2>
+    <p class="language-description" data-i18n="languageDescription">Pilih bahasa yang ingin Anda gunakan.</p>
+    <div class="language-options">
+      <button class="language-option" type="button" data-language-option="id">
+        <span class="language-code">ID</span><span>Indonesia</span><span class="language-arrow" aria-hidden="true">→</span>
+      </button>
+      <button class="language-option" type="button" data-language-option="en">
+        <span class="language-code">EN</span><span>English</span><span class="language-arrow" aria-hidden="true">→</span>
+      </button>
+      <button class="language-option" type="button" data-language-option="fr">
+        <span class="language-code">FR</span><span>Français</span><span class="language-arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+  </dialog>
+  <!-- #endregion Language selection dialog -->
+
+  <!-- #region Main page sections -->
+  <main>
+    <!-- #region Hero section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/images/bus/gray-bus-angle.jpeg" aria-hidden="true">
+          <source src="assets/videos/silau-home-background.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="heroEyebrow">Perjalanan nyaman bersama kami</span>
+        <h1 id="hero-title"><span data-i18n="heroTitleLead">Wujudkan perjalanan</span><br><em data-i18n="heroTitleAccent">menyenangkan.</em></h1>
+        <p data-i18n="heroDescription">Nikmati perjalanan aman dan nyaman untuk wisata, rombongan, acara kantor, dan kebutuhan travel Anda.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#pesan" data-i18n="heroBook">Pesan Bus</a>
+          <button class="button button-secondary" type="button" data-open-gallery data-i18n="heroViewFleet">Lihat Armada</button>
+        </div>
+        <div class="hero-stats" aria-label="Informasi perusahaan" data-i18n-aria-label="companyStats">
+          <div><strong>15+</strong><span data-i18n="statFleet">Armada</span></div>
+          <div><strong>10+</strong><span data-i18n="statRoutes">Rute Populer</span></div>
+          <div><strong>24/7</strong><span data-i18n="statReady">Siap Melayani</span></div>
+        </div>
+      </div>
+    </section>
+    <!-- #endregion Hero section -->
+
+    <!-- #region Fleet gallery dialog -->
+    <dialog class="gallery-dialog" aria-labelledby="gallery-title">
+      <div class="gallery-header">
+        <div>
+          <span class="eyebrow" data-i18n="galleryKicker">Armada Kami</span>
+          <h2 id="gallery-title" data-i18n="galleryTitle">Lihat koleksi kendaraan</h2>
+        </div>
+        <button class="gallery-close" type="button" aria-label="Tutup galeri" data-close-gallery data-i18n-aria-label="galleryClose">&times;</button>
+      </div>
+      <div class="gallery-collections">
+        <section class="gallery-section" aria-labelledby="gallery-bus-title">
+          <h3 id="gallery-bus-title" data-i18n="categoryBus">Bus</h3>
+          <div class="gallery-grid">
+            <figure>
+              <button class="gallery-photo-button" type="button" data-fleet-detail="bus-abu-abu" aria-label="Lihat foto Bus Abu-abu" data-i18n-aria-label="viewGrayBus">
+                <img src="assets/images/bus/gray-bus-angle.jpeg" alt="Bus abu-abu, foto tampak samping" data-i18n-alt="altGrayBusSide">
+              </button>
+              <figcaption><span class="gallery-name" data-i18n="grayBus">Bus Abu-abu</span><span data-i18n="viewThreePhotos">Lihat 3 foto</span></figcaption>
+            </figure>
+            <figure>
+              <button class="gallery-photo-button" type="button" data-fleet-detail="private-coach" aria-label="Lihat foto Private Coach" data-i18n-aria-label="viewPrivateCoach">
+                <img src="assets/images/bus/private-coach.jpg" alt="Private coach berwarna emas" data-i18n-alt="altPrivateCoach">
+              </button>
+              <figcaption><span class="gallery-name" data-i18n="privateCoach">Private Coach</span><span data-i18n="photosComingSoon">Lihat draft foto</span></figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="gallery-section" aria-labelledby="gallery-truck-title">
+          <h3 id="gallery-truck-title" data-i18n="categoryTruck">Truck</h3>
+          <div class="gallery-grid">
+            <figure>
+              <button class="gallery-photo-button" type="button" data-fleet-detail="truck-hitam" aria-label="Lihat foto Truck Hitam" data-i18n-aria-label="viewTruckBlack">
+                <img src="assets/images/truck/black-1.jpg" alt="Truck armada berwarna hitam" data-i18n-alt="altTruckBlack">
+              </button>
+              <figcaption>
+                <span class="gallery-name" data-i18n="truckBlack">Armada Hitam</span>
+                <span data-i18n="photosComingSoon">Lihat draft foto</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <button class="gallery-photo-button" type="button" data-fleet-detail="truck-gold" aria-label="Lihat foto Truck Gold" data-i18n-aria-label="viewTruckGold">
+                <img src="assets/images/truck/gold-1.jpg" alt="Truck armada berwarna emas" data-i18n-alt="altTruckGold">
+              </button>
+              <figcaption>
+                <span class="gallery-name" data-i18n="truckGold">Armada Gold</span>
+                <span data-i18n="photosComingSoon">Lihat draft foto</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <button class="gallery-photo-button" type="button" data-fleet-detail="truck-hijau" aria-label="Lihat foto Truck Hijau" data-i18n-aria-label="viewTruckGreen">
+                <img src="assets/images/truck/green.jpg" alt="Truck armada berwarna hijau" data-i18n-alt="altTruckGreen">
+              </button>
+              <figcaption>
+                <span class="gallery-name" data-i18n="truckGreen">Armada Hijau</span>
+                <span data-i18n="photosComingSoon">Lihat draft foto</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <button class="gallery-photo-button" type="button" data-fleet-detail="truck-lime" aria-label="Lihat foto Truck Lime" data-i18n-aria-label="viewTruckLime">
+                <img src="assets/images/truck/lime.jpg" alt="Truck armada berwarna hijau muda" data-i18n-alt="altTruckLime">
+              </button>
+              <figcaption>
+                <span class="gallery-name" data-i18n="truckLime">Armada Lime</span>
+                <span data-i18n="photosComingSoon">Lihat draft foto</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <button class="gallery-photo-button" type="button" data-fleet-detail="truck-marun" aria-label="Lihat foto Truck Marun" data-i18n-aria-label="viewTruckMaroon">
+                <img src="assets/images/truck/maroon-1.jpg" alt="Truck armada berwarna marun" data-i18n-alt="altTruckMaroon">
+              </button>
+              <figcaption>
+                <span class="gallery-name" data-i18n="truckMaroon">Armada Marun</span>
+                <span data-i18n="photosComingSoon">Lihat draft foto</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <button class="gallery-photo-button" type="button" data-fleet-detail="truck-ungu" aria-label="Lihat foto Truck Ungu" data-i18n-aria-label="viewTruckPurple">
+                <img src="assets/images/truck/purple-1.jpg" alt="Truck armada berwarna ungu" data-i18n-alt="altTruckPurple">
+              </button>
+              <figcaption>
+                <span class="gallery-name" data-i18n="truckPurple">Armada Ungu</span>
+                <span data-i18n="photosComingSoon">Lihat draft foto</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <button class="gallery-photo-button" type="button" data-fleet-detail="truck-toska" aria-label="Lihat foto Truck Toska" data-i18n-aria-label="viewTruckTurquoise">
+                <img src="assets/images/truck/tosca-1.jpg" alt="Truck armada berwarna toska" data-i18n-alt="altTruckTurquoise">
+              </button>
+              <figcaption>
+                <span class="gallery-name" data-i18n="truckTurquoise">Armada Toska</span>
+                <span data-i18n="photosComingSoon">Lihat draft foto</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <button class="gallery-photo-button" type="button" data-fleet-detail="truck-putih" aria-label="Lihat foto Truck Putih" data-i18n-aria-label="viewTruckWhite">
+                <img src="assets/images/truck/white-1.jpg" alt="Truck armada berwarna putih" data-i18n-alt="altTruckWhite">
+              </button>
+              <figcaption>
+                <span class="gallery-name" data-i18n="truckWhite">Armada Putih</span>
+                <span data-i18n="photosComingSoon">Lihat draft foto</span>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+      <section class="fleet-photo-detail" aria-labelledby="fleet-photo-title" hidden>
+        <button class="gallery-back" type="button" data-back-to-collections data-i18n="backToCollections">&larr; Kembali ke koleksi</button>
+        <h3 id="fleet-photo-title"></h3>
+        <div class="gallery-grid" data-fleet-photos></div>
+      </section>
+    </dialog>
+    <!-- #endregion Fleet gallery dialog -->
+
+    <!-- #region Services section -->
+    <section class="section services" id="layanan" aria-labelledby="layanan-title">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="servicesKicker">Layanan Kami</span>
+        <h2 id="layanan-title" data-i18n="servicesTitle">Solusi perjalanan untuk setiap kebutuhan</h2>
+      </div>
+      <div class="service-grid">
+        <a class="service-card" href="#pesan" data-service="bus-tour">
+          <span class="service-icon" aria-hidden="true">01</span>
+          <h3 data-i18n="serviceBusTitle">Sewa Bus Wisata</h3>
+          <p data-i18n="serviceBusDescription">Perjalanan wisata keluarga, sekolah, dan komunitas dengan armada nyaman.</p>
+          <span class="service-link"><span data-i18n="bookService">Pesan layanan</span> <b aria-hidden="true">→</b></span>
+        </a>
+        <a class="service-card" href="#pesan" data-service="corporate">
+          <span class="service-icon" aria-hidden="true">02</span>
+          <h3 data-i18n="serviceCorporateTitle">Perjalanan Kantor</h3>
+          <p data-i18n="serviceCorporateDescription">Layanan transportasi rutin dan outing perusahaan dengan jadwal fleksibel.</p>
+          <span class="service-link"><span data-i18n="bookService">Pesan layanan</span> <b aria-hidden="true">→</b></span>
+        </a>
+        <a class="service-card" href="#pesan" data-service="events">
+          <span class="service-icon" aria-hidden="true">03</span>
+          <h3 data-i18n="serviceEventsTitle">Acara Khusus</h3>
+          <p data-i18n="serviceEventsDescription">Transportasi untuk pernikahan, reuni, dan berbagai acara rombongan.</p>
+          <span class="service-link"><span data-i18n="bookService">Pesan layanan</span> <b aria-hidden="true">→</b></span>
+        </a>
+      </div>
+    </section>
+    <!-- #endregion Services section -->
+
+    <!-- #region Fleet section -->
+    <section class="section fleet" id="armada" aria-labelledby="armada-title">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="fleetKicker">Armada Kami</span>
+        <h2 id="armada-title" data-i18n="fleetTitle">Pilih kendaraan terbaik untuk perjalanan Anda</h2>
+      </div>
+      <div class="fleet-grid">
+        <article class="fleet-card">
+          <div class="bus-visual medium">
+            <button class="fleet-photo-trigger" type="button" data-fleet-detail="medium-bus" aria-label="Lihat foto Medium Bus" data-i18n-aria-label="viewMediumBus">
+              <img class="fleet-image" src="assets/images/bus/gray-bus-side.jpeg" alt="Bus Silau berwarna abu-abu tampak samping" data-i18n-alt="altMediumBus">
+              <span data-i18n="viewThreePhotos">Lihat 3 foto</span>
+            </button>
+          </div>
+          <div class="fleet-info">
+            <h3 data-i18n="mediumBus">Medium Bus</h3>
+            <p data-i18n="mediumSeats">31 seat</p>
+            <strong data-i18n="mediumBenefit">Nyaman &amp; efisien</strong>
+          </div>
+        </article>
+        <article class="fleet-card featured">
+          <div class="bus-visual big">
+            <button class="fleet-photo-trigger" type="button" data-fleet-detail="big-bus" aria-label="Lihat foto Big Bus" data-i18n-aria-label="viewBigBus">
+              <img class="fleet-image" src="assets/images/bus/private-coach.jpg" alt="Bus pariwisata berwarna emas" data-i18n-alt="altBigBus">
+              <span data-i18n="viewThreePhotos">Lihat 3 foto</span>
+            </button>
+          </div>
+          <div class="fleet-info">
+            <h3 data-i18n="bigBus">Big Bus</h3>
+            <p data-i18n="bigSeats">47–59 seat</p>
+            <strong data-i18n="bigBenefit">Favorit rombongan</strong>
+          </div>
+        </article>
+        <article class="fleet-card">
+          <div class="bus-visual executive">
+            <button class="fleet-photo-trigger" type="button" data-fleet-detail="executive-bus" aria-label="Lihat foto Executive Bus" data-i18n-aria-label="viewExecutiveBus">
+              <img class="fleet-image" src="assets/images/bus/gray-bus-angle.jpeg" alt="Bus pariwisata berwarna abu-abu tampak tiga perempat" data-i18n-alt="altExecutiveBus">
+              <span data-i18n="viewThreePhotos">Lihat 3 foto</span>
+            </button>
+          </div>
+          <div class="fleet-info">
+            <h3 data-i18n="executiveBus">Executive Bus</h3>
+            <p data-i18n="executiveSeats">31–45 seat</p>
+            <strong data-i18n="executiveBenefit">Fasilitas premium</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- #endregion Fleet section -->
+
+    <!-- #region About section -->
+    <section class="section about" id="tentang" aria-labelledby="tentang-title">
+      <div class="about-art" aria-hidden="true">
+        <video class="about-video" autoplay muted loop playsinline preload="metadata" poster="assets/images/bus/gray-bus-side.jpeg">
+          <source src="assets/videos/silau-home-background.mp4" type="video/mp4">
+        </video>
+        <div class="route-card">
+          <span data-i18n="routeLabel">Rute perjalanan</span>
+          <strong data-i18n="routeTitle">Tujuan Anda, Prioritas Kami</strong>
+        </div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow" data-i18n="aboutKicker">Tentang Kami</span>
+        <h2 id="tentang-title" data-i18n="aboutTitle">Lebih dari sekadar perjalanan</h2>
+        <p data-i18n="aboutDescription">Silau Tour & Truck menghadirkan pengalaman perjalanan yang aman, tepat waktu, dan penuh kenyamanan. Supir berpengalaman dan armada terawat siap mengantar Anda sampai tujuan.</p>
+        <ul>
+          <li data-i18n="aboutPointClean">Armada bersih dan rutin dirawat</li>
+          <li data-i18n="aboutPointDrivers">Pengemudi profesional dan berpengalaman</li>
+          <li data-i18n="aboutPointPricing">Harga transparan tanpa biaya tersembunyi</li>
+        </ul>
+      </div>
+    </section>
+    <!-- #endregion About section -->
+
+    <!-- #region Booking section -->
+    <section class="booking" id="pesan" aria-labelledby="pesan-title">
+      <div class="booking-copy">
+        <span class="eyebrow" data-i18n="bookingKicker">Siap Berangkat?</span>
+        <h2 id="pesan-title" data-i18n="bookingTitle">Pesan perjalanan Anda sekarang</h2>
+        <p data-i18n="bookingDescription">Hubungi kami untuk konsultasi dan penawaran terbaik sesuai kebutuhan rombongan.</p>
+      </div>
+      <form class="booking-form" id="bookingForm">
+        <label class="form-full"><span data-i18n="serviceLabel">Jenis Layanan</span>
+          <select name="service" required>
+            <option value="" data-i18n="servicePlaceholder">Pilih jenis layanan</option>
+            <option value="bus-tour" data-i18n="serviceBusTitle">Sewa Bus Wisata</option>
+            <option value="corporate" data-i18n="serviceCorporateTitle">Perjalanan Kantor</option>
+            <option value="events" data-i18n="serviceEventsTitle">Acara Khusus</option>
+            <option value="truck-rental" data-i18n="serviceTruck">Sewa Truck</option>
+          </select>
+        </label>
+        <fieldset class="fleet-category-picker form-full">
+          <legend data-i18n="fleetCategoryLabel">Pilih kategori armada</legend>
+          <div class="fleet-category-options">
+            <label class="fleet-category-card">
+              <input type="radio" name="fleetCategory" value="bus" checked>
+              <span class="fleet-category-content">
+                <img src="assets/images/bus/gray-bus-side.jpeg" alt="">
+                <span class="fleet-category-copy">
+                  <strong data-i18n="categoryBus">Bus</strong>
+                  <small data-i18n="busCategoryDescription">Untuk perjalanan rombongan</small>
+                </span>
+              </span>
+            </label>
+            <label class="fleet-category-card">
+              <input type="radio" name="fleetCategory" value="truck">
+              <span class="fleet-category-content">
+                <img src="assets/images/truck/black-1.jpg" alt="">
+                <span class="fleet-category-copy">
+                  <strong data-i18n="categoryTruck">Truck</strong>
+                  <small data-i18n="truckCategoryDescription">Pilih armada truck</small>
+                </span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+        <label><span data-i18n="nameLabel">Nama Lengkap</span>
+          <input type="text" name="name" placeholder="Masukkan nama Anda" data-i18n-placeholder="namePlaceholder" autocomplete="name" required>
+        </label>
+        <label><span data-i18n="phoneLabel">Nomor WhatsApp</span>
+          <input type="tel" name="phone" placeholder="Contoh: 0812 3456 7890" data-i18n-placeholder="phonePlaceholder" autocomplete="tel" required>
+        </label>
+        <label><span data-i18n="fleetLabel">Pilih Armada</span>
+          <select name="fleet" required>
+            <option value="" data-i18n="busFleetPlaceholder">Pilih armada bus</option>
+            <optgroup label="Bus" data-i18n-label="categoryBus" data-fleet-category="bus">
+              <option value="medium-bus" data-fleet-category="bus" data-i18n="mediumOption">Medium Bus — 31 seat</option>
+              <option value="big-bus" data-fleet-category="bus" data-i18n="bigOption">Big Bus — 47–59 seat</option>
+              <option value="executive-bus" data-fleet-category="bus" data-i18n="executiveOption">Executive Bus — 31–45 seat</option>
+            </optgroup>
+            <optgroup label="Truck" data-i18n-label="categoryTruck" data-fleet-category="truck" hidden>
+              <option value="truck-black" data-fleet-category="truck" data-i18n="truckBlack">Truck Hitam</option>
+              <option value="truck-gold" data-fleet-category="truck" data-i18n="truckGold">Truck Gold</option>
+              <option value="truck-green" data-fleet-category="truck" data-i18n="truckGreen">Truck Hijau</option>
+              <option value="truck-lime" data-fleet-category="truck" data-i18n="truckLime">Truck Lime</option>
+              <option value="truck-maroon" data-fleet-category="truck" data-i18n="truckMaroon">Truck Marun</option>
+              <option value="truck-purple" data-fleet-category="truck" data-i18n="truckPurple">Truck Ungu</option>
+              <option value="truck-turquoise" data-fleet-category="truck" data-i18n="truckTurquoise">Truck Toska</option>
+              <option value="truck-white" data-fleet-category="truck" data-i18n="truckWhite">Truck Putih</option>
+            </optgroup>
+          </select>
+        </label>
+        <label data-passenger-field><span data-i18n="passengerLabel">Jumlah Penumpang</span>
+          <input type="number" name="passengers" min="1" placeholder="Contoh: 30" data-i18n-placeholder="passengerPlaceholder" required>
+        </label>
+        <label><span data-i18n="pickupLabel">Lokasi Penjemputan</span>
+          <input type="text" name="pickup" placeholder="Alamat atau kota penjemputan" data-i18n-placeholder="pickupPlaceholder" required>
+        </label>
+        <label><span data-i18n="destinationLabel">Tujuan</span>
+          <input type="text" name="destination" placeholder="Kota tujuan" data-i18n-placeholder="destinationPlaceholder" required>
+        </label>
+        <label><span data-i18n="dateLabel">Tanggal Keberangkatan</span>
+          <input type="date" name="date" required>
+        </label>
+        <button class="button button-primary" type="submit" data-i18n="submitRequest">Kirim Permintaan</button>
+      </form>
+    </section>
+    <!-- #endregion Booking section -->
+  </main>
+  <!-- #endregion Main page sections -->
+
+  <!-- #region Footer -->
+  <footer>
+    <a class="brand brand-light" href="#beranda" aria-label="Silau Tour & Truck, kembali ke beranda" data-i18n-aria-label="brandHome">
+      <img class="brand-logo" src="assets/images/branding/silau-logo.png" alt="" aria-hidden="true">
+      <span class="brand-name">
+        <strong>Silau Tour & Truck</strong>
+        <small data-i18n="brandTagline">Bus &amp; Travel</small>
+      </span>
+    </a>
+    <p>&copy; <span id="year"></span> <span data-i18n="footerRights">Silau Tour & Truck. Semua hak dilindungi.</span></p>
+    <a class="footer-phone" href="tel:+6285211424202">+62 852 1142 4202</a>
+  </footer>
+  <!-- #endregion Footer -->
+
+  <!-- #region Scripts -->
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <!-- #endregion Scripts -->
+</body>
+</html>
